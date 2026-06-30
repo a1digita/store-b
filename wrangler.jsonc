@@ -7,11 +7,11 @@
     {
       "binding": "DB",
       "database_name": "store",
-      "database_id": ""
+      "database_id": "8a264e77-7460-47ee-8555-51ef757ca364"
     }
   ],
   "vars": {
-    "JWT_SECRET": "",
+    "JWT_SECRET": "8a264e77-7460-47ee-8555-51ef757ca364",
     "APP_ENV": "development"
   }
 }
